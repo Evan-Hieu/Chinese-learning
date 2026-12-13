@@ -103,3 +103,5 @@ Validation: node verify.cjs includes previous lessons, seven new views/modes, re
 Added user-supplied pages 53–64 and Q3B5.mp3 / Q3B5.NC.MP3. Includes 16 vocabulary contexts, two dialogues about habits/progress/friends, sentence-final 了 for change, 要/快要/马上要/就要……了 for imminent events, vocabulary/reading/before-now matching/了-usage exercises with explanations, picture prompts and saved personal change notes. Original audio remains unassigned to textbook codes without verified transcripts; extension listening is ungraded.
 
 Validation: node verify.cjs covers all previous lessons, seven new views, six practice modes, nuanced 了 usage, true/false symbols without accepting empty or punctuation-only answers, source assets and lesson/course progress isolation.
+
+Quyển 3 Bài 6: 19 mục từ, bổ ngữ 得 và tính từ lặp, hai hội thoại, sáu dạng luyện tập, 12 trang gốc (65–76), hai file MP3 và tiến độ riêng. Phần nghe mở rộng để đối chiếu bản ghi, chưa gán đáp án khi chưa xác nhận nội dung âm thanh.
