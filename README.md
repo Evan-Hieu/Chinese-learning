@@ -109,3 +109,5 @@ Quyển 3 Bài 6: 19 mục từ, bổ ngữ 得 và tính từ lặp, hai hội 
 Quyển 3 Bài 7: 19 mục từ, động từ phương hướng 来/去 và vị trí địa điểm, hai hội thoại tàu điện/xe buýt, năm dạng luyện tập, 10 trang gốc (77–86), hai MP3 và tiến độ riêng. Câu hỏi nghe có đáp án tham khảo từ văn bản; nghe mở rộng tự đối chiếu bản ghi.
 
 Quyển 3 Bài 8: 16 mục từ, hai tân ngữ và tính từ làm định ngữ, hai hội thoại tìm bạn ngôn ngữ/gia sư đàn nhị, sáu dạng luyện tập, 11 trang gốc (87–97), hai MP3 và tiến độ riêng. Phần nghe mở rộng tự đối chiếu bản ghi.
+
+Quyển 3 Bài 9: 21 mục từ, các mẫu so sánh 比/没有/有/跟一样, hai hội thoại thời tiết, sáu dạng luyện tập, 12 trang gốc (99–110), hai MP3 và tiến độ riêng. Nghe mở rộng tự đối chiếu bản ghi.
