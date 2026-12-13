@@ -1,0 +1,41 @@
+const q3b10Data={title:'足球比赛很精彩',pinyin:'Zúqiú bǐsài hěn jīngcǎi',vi:'Trận bóng đá rất hấp dẫn',rows:[
+['迷','mí','người hâm mộ, say mê','我是一个足球迷。','Wǒ shì yí ge zúqiúmí.','Tôi là một người hâm mộ bóng đá.'],
+['世界杯','shìjièbēi','World Cup','今晚有世界杯比赛。','Jīnwǎn yǒu shìjièbēi bǐsài.','Tối nay có trận World Cup.'],
+['转播','zhuǎnbō','truyền hình, phát sóng tiếp','电视转播比赛。','Diànshì zhuǎnbō bǐsài.','Ti vi phát sóng trận đấu.'],
+['队','duì','đội','你支持哪个队？','Nǐ zhīchí nǎ ge duì?','Bạn ủng hộ đội nào?'],
+['精彩','jīngcǎi','hấp dẫn, đặc sắc','比赛很精彩。','Bǐsài hěn jīngcǎi.','Trận đấu rất hấp dẫn.'],
+['赢','yíng','thắng','他们赢了比赛。','Tāmen yíng le bǐsài.','Họ đã thắng trận đấu.'],
+['实力','shílì','thực lực','两个队实力一样。','Liǎng ge duì shílì yíyàng.','Hai đội có thực lực ngang nhau.'],
+['强','qiáng','mạnh','他们的实力很强。','Tāmen de shílì hěn qiáng.','Thực lực của họ rất mạnh.'],
+['输','shū','thua','我们输了比赛。','Wǒmen shū le bǐsài.','Chúng tôi đã thua trận đấu.'],
+['技术','jìshù','kỹ thuật','他的技术比我好。','Tā de jìshù bǐ wǒ hǎo.','Kỹ thuật của anh ấy tốt hơn tôi.'],
+['房间','fángjiān','phòng','来我的房间看吧。','Lái wǒ de fángjiān kàn ba.','Đến phòng tôi xem nhé.'],
+['结束','jiéshù','kết thúc','比赛快要结束了。','Bǐsài kuàiyào jiéshù le.','Trận đấu sắp kết thúc rồi.'],
+['比','bǐ','tỉ số … trên …','比赛结果是二比零。','Bǐsài jiéguǒ shì èr bǐ líng.','Kết quả trận đấu là hai không.'],
+['机会','jīhuì','cơ hội','他们有很多好机会。','Tāmen yǒu hěn duō hǎo jīhuì.','Họ có nhiều cơ hội tốt.'],
+['运气','yùnqi','may mắn, vận may','他们今天运气很好。','Tāmen jīntiān yùnqi hěn hǎo.','Hôm nay họ rất may mắn.'],
+['紧张','jǐnzhāng','căng thẳng, kịch tính','比赛太紧张了。','Bǐsài tài jǐnzhāng le.','Trận đấu căng thẳng quá.'],
+['加油','jiā yóu','cố lên, cổ vũ','我给我们队加油。','Wǒ gěi wǒmen duì jiā yóu.','Tôi cổ vũ đội của chúng tôi.']
+],dialogues:[['10-1 · Hẹn xem bóng đá',[
+['韩美京','欧文，听说你是个足球迷，今晚有世界杯比赛，你一定看电视转播吧。','Ōuwén, tīngshuō nǐ shì ge zúqiúmí, jīnwǎn yǒu shìjièbēi bǐsài, nǐ yídìng kàn diànshì zhuǎnbō ba.','Owen, nghe nói bạn mê bóng đá. Tối nay có World Cup, chắc bạn xem truyền hình chứ?'],
+['欧文','当然看，今晚是韩国队跟美国队比赛，一定很精彩。韩美京，你也是个足球迷？','Dāngrán kàn, jīnwǎn shì Hánguóduì gēn Měiguóduì bǐsài, yídìng hěn jīngcǎi. Hán Měijīng, nǐ yě shì ge zúqiúmí?','Tất nhiên, tối nay Hàn Quốc đấu với Mỹ, chắc rất hấp dẫn. Han Mijing, bạn cũng mê bóng đá sao?'],
+['韩美京','对，我跟你一样。你觉得今晚哪个队会赢？','Duì, wǒ gēn nǐ yíyàng. Nǐ juéde jīnwǎn nǎ ge duì huì yíng?','Đúng, giống bạn. Bạn nghĩ tối nay đội nào thắng?'],
+['欧文','我觉得韩国队的实力没有美国队强，一定会输。','Wǒ juéde Hánguóduì de shílì méiyǒu Měiguóduì qiáng, yídìng huì shū.','Tôi nghĩ thực lực Hàn Quốc không mạnh bằng Mỹ, chắc sẽ thua.'],
+['韩美京','我觉得韩国队的技术比美国队好一些，一定会赢。','Wǒ juéde Hánguóduì de jìshù bǐ Měiguóduì hǎo yìxiē, yídìng huì yíng.','Tôi nghĩ kỹ thuật Hàn Quốc tốt hơn Mỹ một chút, chắc sẽ thắng.'],
+['欧文','谁赢谁输，晚上就知道了。','Shéi yíng shéi shū, wǎnshang jiù zhīdào le.','Ai thắng ai thua, tối sẽ biết.'],
+['韩美京','可是，我房间的电视昨天坏了，不能看了。','Kěshì, wǒ fángjiān de diànshì zuótiān huài le, bù néng kàn le.','Nhưng ti vi phòng tôi hỏng hôm qua rồi, không xem được nữa.'],
+['欧文','来我的房间看吧，今天有很多同学来看，很热闹。','Lái wǒ de fángjiān kàn ba, jīntiān yǒu hěn duō tóngxué lái kàn, hěn rènao.','Đến phòng tôi xem đi, hôm nay nhiều bạn đến xem, rất vui.'],
+['韩美京','我能带我的韩国同屋来吗？','Wǒ néng dài wǒ de Hánguó tóngwū lái ma?','Tôi dẫn bạn cùng phòng người Hàn đến được không?'],
+['欧文','非常欢迎。','Fēicháng huānyíng.','Rất hoan nghênh.'],
+['韩美京','那晚上见。','Nà wǎnshang jiàn.','Vậy tối gặp nhé.']
+]],['10-2 · Trận đấu sắp kết thúc',[
+['欧文','比赛快要结束了，还是零比零。','Bǐsài kuàiyào jiéshù le, háishi líng bǐ líng.','Trận đấu sắp kết thúc, vẫn không không.'],
+['韩美京','美国队今天踢得非常好。','Měiguóduì jīntiān tī de fēicháng hǎo.','Hôm nay đội Mỹ đá rất tốt.'],
+['欧文','韩国队踢得也不错。','Hánguóduì tī de yě búcuò.','Đội Hàn Quốc đá cũng khá.'],
+['韩美京','韩国队有很多次好机会，可是都没能进球。','Hánguóduì yǒu hěn duō cì hǎo jīhuì, kěshì dōu méi néng jìn qiú.','Hàn Quốc có nhiều cơ hội tốt nhưng đều không ghi được bàn.'],
+['欧文','美国队也一样，运气不好。','Měiguóduì yě yíyàng, yùnqi bù hǎo.','Mỹ cũng vậy, không may mắn.'],
+['韩美京','比赛太紧张了，韩国队加油！欧文，你在给美国队加油吗？','Bǐsài tài jǐnzhāng le, Hánguóduì jiā yóu! Ōuwén, nǐ zài gěi Měiguóduì jiā yóu ma?','Trận đấu căng thẳng quá, Hàn Quốc cố lên! Owen, bạn đang cổ vũ Mỹ sao?'],
+['欧文','当然了，我是美国球迷。','Dāngrán le, wǒ shì Měiguó qiúmí.','Tất nhiên, tôi là người hâm mộ đội Mỹ.'],
+['韩美京','今晚的比赛是不是零比零呢？','Jīnwǎn de bǐsài shì bu shì líng bǐ líng ne?','Trận tối nay có phải sẽ không không không nhỉ?'],
+['欧文','看看谁的运气更好。','Kànkan shéi de yùnqi gèng hǎo.','Xem ai may mắn hơn.']
+]]],reading:'今天是周末，欧文和朋友晚上聚会。小明____（dài）来了一个女生，高高的____（gèzi），长长的头____（fa），长得很漂亮。小明给大家____（jiè）绍，她叫黄丽，是自己的女朋友，互相已经非常____（liǎo）解了。黄丽二胡拉____（de）特别好，欧文从上个星期开始学习拉二胡，已经____（huì）拉一点儿了，就让黄丽再教他拉二胡。黄丽听了以后，觉得欧文有____（jìn）步，还得加____（yóu）。',exercises:{vocab:[['比赛结果是二（　）零。','比'],['他们实力太强，我们没有赢的（　）。','机会'],['昨天的比赛，他们赢了，我们（　）了。','输'],['我们的实力一样，他们（　）很好，所以赢了。','运气']],reading:[['dài','带'],['gèzi','个子'],['fa','发'],['jiè','介'],['liǎo','了'],['de','得'],['huì','会'],['jìn','进'],['yóu','油']],match:[['欧文 → 最近学习的乐器','刚刚学习拉二胡'],['小明 → 带谁来','带来了女朋友'],['小明 → 对黄丽的了解','很了解黄丽'],['黄丽 → 拉二胡的水平','拉二胡的水平很高'],['欧文 → 黄丽给他的建议','得努力'],['欧文 → 还需要怎样做','加油']],choose:[['他没有学过用微信，当然不（　）用。','会'],['我肚子不舒服，现在（　）吃饭。','不想'],['天气很不好，明天（　）下雨吧。','会'],['坐公共汽车（　）坐地铁慢多了。','比'],['你的技术（　）我这么高吗？','有'],['你说（　）汉语很标准。','的'],['你说汉语说（　）很标准。','得'],['明天星期天，我在家学习，不（　）。','出去'],['出租车已经（　）了，在等我们。','过来'],['书店（　）地铁站的东边。','在']],insertion:[['把“了”放进句子：他不想坐地铁去。','他不想坐地铁去了。'],['把“的”放进句子：你是什么时候认识他？','你是什么时候认识他的？'],['把“去”放进句子：我现在要上楼。','我现在要上楼去。'],['把“不”放进句子：他最近吃得多，瘦了。','他最近吃得不多，瘦了。'],['把“的”放进句子：你穿这件衣服很漂亮，在哪儿买的？','你穿的这件衣服很漂亮，在哪儿买的？'],['把“我”放进句子：他没有告诉他的电话号码。','他没有告诉我他的电话号码。'],['把“让”放进句子：他我明天给他发一个短信。','他让我明天给他发一个短信。'],['把“得”放进句子：他感冒了，今天去医院看病。','他感冒了，今天得去医院看病。'],['把“两次”放进句子：我每天给朋友发短信。','我每天给朋友发两次短信。'],['把“比”放进句子：我觉得下雪下雨好。','我觉得下雪比下雨好。']]}};

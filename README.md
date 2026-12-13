@@ -111,3 +111,5 @@ Quyển 3 Bài 7: 19 mục từ, động từ phương hướng 来/去 và vị
 Quyển 3 Bài 8: 16 mục từ, hai tân ngữ và tính từ làm định ngữ, hai hội thoại tìm bạn ngôn ngữ/gia sư đàn nhị, sáu dạng luyện tập, 11 trang gốc (87–97), hai MP3 và tiến độ riêng. Phần nghe mở rộng tự đối chiếu bản ghi.
 
 Quyển 3 Bài 9: 21 mục từ, các mẫu so sánh 比/没有/有/跟一样, hai hội thoại thời tiết, sáu dạng luyện tập, 12 trang gốc (99–110), hai MP3 và tiến độ riêng. Nghe mở rộng tự đối chiếu bản ghi.
+
+Quyển 3 Bài 10: 17 mục từ bóng đá, ôn ngữ pháp Bài 1–9, hai hội thoại, sáu dạng luyện tập với chọn từ/đặt từ, chín trang gốc (111–119), hai MP3 và tiến độ riêng. Nghe mở rộng tự đối chiếu bản ghi.
