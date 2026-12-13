@@ -107,3 +107,5 @@ Validation: node verify.cjs covers all previous lessons, seven new views, six pr
 Quyển 3 Bài 6: 19 mục từ, bổ ngữ 得 và tính từ lặp, hai hội thoại, sáu dạng luyện tập, 12 trang gốc (65–76), hai file MP3 và tiến độ riêng. Phần nghe mở rộng để đối chiếu bản ghi, chưa gán đáp án khi chưa xác nhận nội dung âm thanh.
 
 Quyển 3 Bài 7: 19 mục từ, động từ phương hướng 来/去 và vị trí địa điểm, hai hội thoại tàu điện/xe buýt, năm dạng luyện tập, 10 trang gốc (77–86), hai MP3 và tiến độ riêng. Câu hỏi nghe có đáp án tham khảo từ văn bản; nghe mở rộng tự đối chiếu bản ghi.
+
+Quyển 3 Bài 8: 16 mục từ, hai tân ngữ và tính từ làm định ngữ, hai hội thoại tìm bạn ngôn ngữ/gia sư đàn nhị, sáu dạng luyện tập, 11 trang gốc (87–97), hai MP3 và tiến độ riêng. Phần nghe mở rộng tự đối chiếu bản ghi.
