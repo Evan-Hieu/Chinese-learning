@@ -79,3 +79,9 @@ Lesson 10 — 给您添麻烦了！ adds nineteen vocabulary groups, two transcr
 Added the user's textbook pages 1–13 and original Q3B1.mp3 / Q3B1.NC.MP3. Includes 22 vocabulary entries with authored sentence contexts, two transcribed textbook dialogues, existence sentences with 有 / 是, verb reduplication, vocabulary/reading/location/有是 在 exercises, picture prompts, saved open writing and handwriting practice. The four grammar display modes and shared Mandarin AI playback remain available. Course snapshots preserve active HSK2 and HSK3 lesson progress independently. Audio files are not assigned to textbook listening codes or automatically graded without a verified transcript.
 
 Validation: node verify.cjs covers all previous lessons plus new course routing, exercise grading, source assets and round-trip HSK2/HSK3 progress.
+
+### Quyển 3 · Bài 2 (HSK3)
+
+Added pages 15–27, 20 vocabulary entries and authored contexts, two textbook dialogues (phone top-up / WeChat), modal verb summary with aligned Chinese/pinyin/Vietnamese examples, vocabulary/reading/character matching/modal exercises, picture prompts and open app-instruction notes. Includes Q3B2.mp3 and Q3B2.NC.MP3 without assuming a mapping to textbook audio codes. HSK3 lesson progress now uses namespaced keys so Lesson 1, Lesson 2 and HSK2 progress remain independent.
+
+Validation: node verify.cjs covers the previous suite and both HSK3 lessons, including course and lesson switching, modal grading alternatives, thirteen images and two original audio files.
