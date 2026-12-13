@@ -85,3 +85,9 @@ Validation: node verify.cjs covers all previous lessons plus new course routing,
 Added pages 15–27, 20 vocabulary entries and authored contexts, two textbook dialogues (phone top-up / WeChat), modal verb summary with aligned Chinese/pinyin/Vietnamese examples, vocabulary/reading/character matching/modal exercises, picture prompts and open app-instruction notes. Includes Q3B2.mp3 and Q3B2.NC.MP3 without assuming a mapping to textbook audio codes. HSK3 lesson progress now uses namespaced keys so Lesson 1, Lesson 2 and HSK2 progress remain independent.
 
 Validation: node verify.cjs covers the previous suite and both HSK3 lessons, including course and lesson switching, modal grading alternatives, thirteen images and two original audio files.
+
+### Quyển 3 · Bài 3 (HSK3)
+
+Added the user's pages 29–40 and Q3B3.mp3 / Q3B3.NC.MP3. Includes 21 vocabulary entries with authored contexts, two textbook medical-visit dialogues with pinyin and Vietnamese translations, frequency phrases, pronoun-object placement, verb/clause + 的 noun modifiers, vocabulary/reading/verb-noun/frequency exercises, saved personal habits, picture prompts and open role-play notes. Textbook audio codes remain unassigned without verified transcripts; extension listening is ungraded. Dialogue and reading frequencies are kept separate, following their distinct source stories.
+
+Validation: node verify.cjs covers seven views, seven practice modes, frequency-word grading, assets and round-trip progress isolation across all three Quyển 3 lessons and HSK2.

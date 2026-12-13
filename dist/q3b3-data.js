@@ -1,0 +1,61 @@
+// Quyển 3 Bài 3, source pages 29–40 supplied by the user.
+// Context sentences are authored language practice; dialogues are textbook transcriptions.
+const q3b3Data={title:'这药每天吃几次？',pinyin:'Zhè yào měi tiān chī jǐ cì?',vi:'Thuốc này mỗi ngày uống mấy lần?',rows:[
+['第','dì','tiền tố chỉ thứ tự','这是我第一次来中国。','Zhè shì wǒ dì yī cì lái Zhōngguó.','Đây là lần đầu tiên tôi đến Trung Quốc.'],
+['医院','yīyuàn','bệnh viện','学校附近有一家医院。','Xuéxiào fùjìn yǒu yì jiā yīyuàn.','Gần trường có một bệnh viện.'],
+['看病','kàn bìng','đi khám bệnh','他今天去医院看病。','Tā jīntiān qù yīyuàn kàn bìng.','Hôm nay anh ấy đến bệnh viện khám bệnh.'],
+['舒服','shūfu','dễ chịu, thoải mái','我今天身体不舒服。','Wǒ jīntiān shēntǐ bù shūfu.','Hôm nay tôi thấy người không khỏe.'],
+['头疼','tóuténg','đau đầu','我有点儿头疼。','Wǒ yǒudiǎnr tóuténg.','Tôi hơi đau đầu.'],
+['发烧','fā shāo','sốt','他昨天发烧了。','Tā zuótiān fā shāo le.','Hôm qua anh ấy bị sốt.'],
+['感冒','gǎnmào','bị cảm','我上个月感冒过一次。','Wǒ shàng ge yuè gǎnmàoguo yí cì.','Tháng trước tôi bị cảm một lần.'],
+['量','liáng','đo','医生给他量体温。','Yīshēng gěi tā liáng tǐwēn.','Bác sĩ đo thân nhiệt cho anh ấy.'],
+['体温','tǐwēn','thân nhiệt','你的体温高吗？','Nǐ de tǐwēn gāo ma?','Thân nhiệt của bạn có cao không?'],
+['高','gāo','cao','他的体温很高。','Tā de tǐwēn hěn gāo.','Thân nhiệt của anh ấy rất cao.'],
+['度','dù','độ (đơn vị đo)','他的体温是三十八度五。','Tā de tǐwēn shì sānshíbā dù wǔ.','Thân nhiệt của anh ấy là 38,5 độ.'],
+['打针','dǎ zhēn','tiêm','他昨天去医院打针了。','Tā zuótiān qù yīyuàn dǎ zhēn le.','Hôm qua anh ấy đến bệnh viện tiêm.'],
+['药','yào','thuốc','这药每天吃几次？','Zhè yào měi tiān chī jǐ cì?','Thuốc này mỗi ngày uống mấy lần?'],
+['胃口','wèikǒu','sự thèm ăn, khẩu vị','我今天没有胃口。','Wǒ jīntiān méiyǒu wèikǒu.','Hôm nay tôi không muốn ăn.'],
+['拉肚子','lā dùzi','bị tiêu chảy','他昨天拉肚子了。','Tā zuótiān lā dùzi le.','Hôm qua anh ấy bị tiêu chảy.'],
+['洗手间','xǐshǒujiān','nhà vệ sinh','请问，洗手间在哪儿？','Qǐngwèn, xǐshǒujiān zài nǎr?','Xin hỏi, nhà vệ sinh ở đâu?'],
+['牛奶','niúnǎi','sữa bò','我每天早上喝一杯牛奶。','Wǒ měi tiān zǎoshang hē yì bēi niúnǎi.','Mỗi sáng tôi uống một cốc sữa.'],
+['蛋糕','dàngāo','bánh ngọt, bánh kem','这是妈妈买的蛋糕。','Zhè shì māma mǎi de dàngāo.','Đây là bánh mẹ mua.'],
+['可能','kěnéng','có lẽ, có thể','他今天可能不来。','Tā jīntiān kěnéng bù lái.','Hôm nay có lẽ anh ấy không đến.'],
+['先','xiān','trước, trước tiên','我先去图书馆。','Wǒ xiān qù túshūguǎn.','Tôi đến thư viện trước.'],
+['休息','xiūxi','nghỉ ngơi','我想在家休息一天。','Wǒ xiǎng zài jiā xiūxi yì tiān.','Tôi muốn nghỉ ở nhà một ngày.']
+],dialogues:[['03-1 · Khám cảm và sốt',[
+['医生','你是第一次在中国的医院看病吗？','Nǐ shì dì yī cì zài Zhōngguó de yīyuàn kàn bìng ma?','Đây là lần đầu bạn khám bệnh ở bệnh viện Trung Quốc à?'],
+['田中','不，上个月来过一次。','Bù, shàng ge yuè láiguo yí cì.','Không, tháng trước tôi đã đến một lần.'],
+['医生','你哪儿不舒服？','Nǐ nǎr bù shūfu?','Bạn thấy khó chịu ở đâu?'],
+['田中','我头疼，有点儿发烧。','Wǒ tóuténg, yǒudiǎnr fā shāo.','Tôi đau đầu, hơi sốt.'],
+['医生','最近感冒过吗？','Zuìjìn gǎnmàoguo ma?','Gần đây bạn có bị cảm không?'],
+['田中','上个月感冒过一次。','Shàng ge yuè gǎnmàoguo yí cì.','Tháng trước tôi bị cảm một lần.'],
+['医生','量量体温吧。','Liángliang tǐwēn ba.','Đo thân nhiệt nhé.'],
+['田中','体温高吗？','Tǐwēn gāo ma?','Thân nhiệt có cao không?'],
+['医生','三十九度五，很高。','Sānshíjiǔ dù wǔ, hěn gāo.','39,5 độ, rất cao.'],
+['田中','需要打针吗？','Xūyào dǎ zhēn ma?','Có cần tiêm không?'],
+['医生','要，每天打一次，打三天。','Yào, měi tiān dǎ yí cì, dǎ sān tiān.','Có, mỗi ngày tiêm một lần, tiêm ba ngày.'],
+['田中','要不要吃药？','Yào bu yào chī yào?','Có cần uống thuốc không?'],
+['医生','当然要，这是感冒药，每天吃三次。','Dāngrán yào, zhè shì gǎnmàoyào, měi tiān chī sān cì.','Tất nhiên, đây là thuốc cảm, mỗi ngày uống ba lần.'],
+['田中','你说什么？请再说一遍。','Nǐ shuō shénme? Qǐng zài shuō yí biàn.','Bác sĩ nói gì? Xin nói lại một lần.'],
+['医生','这是感冒药，早上吃一次，中午吃一次，晚上吃一次。','Zhè shì gǎnmàoyào, zǎoshang chī yí cì, zhōngwǔ chī yí cì, wǎnshang chī yí cì.','Đây là thuốc cảm, sáng uống một lần, trưa một lần, tối một lần.']
+]],['03-2 · Khám đau bụng',[
+['海伦','医生，您好。','Yīshēng, nín hǎo.','Chào bác sĩ.'],
+['医生','你好！你哪儿不舒服？','Nǐ hǎo! Nǐ nǎr bù shūfu?','Chào bạn! Bạn thấy khó chịu ở đâu?'],
+['海伦','肚子疼，没有胃口，不想吃饭。','Dùzi téng, méiyǒu wèikǒu, bù xiǎng chī fàn.','Tôi đau bụng, không thấy thèm ăn, không muốn ăn cơm.'],
+['医生','拉肚子吗？','Lā dùzi ma?','Có bị tiêu chảy không?'],
+['海伦','是的，昨天晚上去了四五次洗手间。','Shì de, zuótiān wǎnshang qùle sì wǔ cì xǐshǒujiān.','Có, tối qua tôi đi vệ sinh bốn, năm lần.'],
+['医生','你昨天吃的东西有没有问题？','Nǐ zuótiān chī de dōngxi yǒu méiyǒu wèntí?','Đồ bạn ăn hôm qua có vấn đề gì không?'],
+['海伦','我喝的牛奶或吃的蛋糕不太新鲜。','Wǒ hē de niúnǎi huò chī de dàngāo bú tài xīnxiān.','Sữa tôi uống hoặc bánh tôi ăn không được tươi lắm.'],
+['医生','吃点儿药吧。','Chī diǎnr yào ba.','Uống chút thuốc nhé.'],
+['海伦','这药每天吃几次？','Zhè yào měi tiān chī jǐ cì?','Thuốc này mỗi ngày uống mấy lần?'],
+['医生','早上吃一次，中午吃一次，晚上吃一次。','Zǎoshang chī yí cì, zhōngwǔ chī yí cì, wǎnshang chī yí cì.','Sáng uống một lần, trưa một lần, tối một lần.'],
+['海伦','先吃药还是先吃饭？','Xiān chī yào háishi xiān chī fàn?','Uống thuốc trước hay ăn cơm trước?'],
+['医生','先吃药。','Xiān chī yào.','Uống thuốc trước.'],
+['海伦','一吃就能好吗？我下午还得上课。','Yì chī jiù néng hǎo ma? Wǒ xiàwǔ hái děi shàng kè.','Uống vào là khỏi được không? Chiều tôi còn phải đi học.'],
+['医生','你得在家休息，多喝点儿水，不能去上课。','Nǐ děi zài jiā xiūxi, duō hē diǎnr shuǐ, bù néng qù shàng kè.','Bạn phải nghỉ ở nhà, uống thêm nước, không thể đi học.']
+]]],reading:'田中身体不舒服，头____，____肚子，有点儿发烧，没有____，昨天只吃了一顿饭。他去学校附近的医院看病。那家医院不大，看病____人非常多。医生给田中量了一下____温，说可能是因为田中吃的水果不____。田中需要吃药、打针。现在田中每天吃两次药，去医院打一次针。不过，两天了，他还是不想吃饭。后天有比赛，怎么办？田中很担心，有没有一吃____好的药呢？',exercises:{
+vocab:[['他今天拉肚子，在家里去了很多次（　）。','洗手间'],['我身体不（　），去医院看病。','舒服'],['我昨天没有吃饭，没有（　）。','胃口'],['我不喜欢吃（　），也不喜欢打针。','药']],
+reading:[['téng：头____。','疼'],['lā：____肚子。','拉'],['wèikǒu：没有____。','胃口'],['de：看病____人非常多。','的'],['tǐ：量了一下____温。','体'],['xīnxiān：水果不____。','新鲜'],['jiù：有没有一吃____好的药呢？','就']],
+choose:[['请等一（　），我想看一（　）微信。','下，下'],['这个歌很好听，我想再听一（　）。','遍'],['这是感冒药，每天吃四（　）。','次'],['一天吃三（　）饭。','顿'],['我跟他见过两（　）面。','次']],
+match:[['看 + ____','病'],['拉 + ____','肚子'],['发 + ____','烧'],['量 + ____','体温'],['吃 + ____','药'],['打 + ____','针'],['去 + ____','医院']]
+}};
