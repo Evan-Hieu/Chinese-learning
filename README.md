@@ -97,3 +97,9 @@ Validation: node verify.cjs covers seven views, seven practice modes, frequency-
 Added user-supplied pages 41–52 and Q3B4.mp3 / Q3B4.NC.MP3. Includes 17 vocabulary contexts, two dialogues (birthday invitation / treating friends), pivotal sentences with 请、叫、让, 是不是 confirmation questions, vocabulary/reading/matching/rearrangement exercises, picture prompts, confirmation practice and saved invitation drafts. Original audio remains unassigned to textbook codes without verified transcripts; extension listening is ungraded.
 
 Validation: node verify.cjs includes previous lessons, seven new views/modes, rearrangement variants and negation, source assets and lesson/course progress isolation.
+
+### Quyển 3 · Bài 5 (HSK3)
+
+Added user-supplied pages 53–64 and Q3B5.mp3 / Q3B5.NC.MP3. Includes 16 vocabulary contexts, two dialogues about habits/progress/friends, sentence-final 了 for change, 要/快要/马上要/就要……了 for imminent events, vocabulary/reading/before-now matching/了-usage exercises with explanations, picture prompts and saved personal change notes. Original audio remains unassigned to textbook codes without verified transcripts; extension listening is ungraded.
+
+Validation: node verify.cjs covers all previous lessons, seven new views, six practice modes, nuanced 了 usage, true/false symbols without accepting empty or punctuation-only answers, source assets and lesson/course progress isolation.
