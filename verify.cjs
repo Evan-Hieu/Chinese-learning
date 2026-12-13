@@ -467,3 +467,16 @@ console.log('PASS: AI voice selection prefers mainland Mandarin natural voices, 
 
 run(`const redExample=submittedHanziFeedback(compareHanzi('我想买一下衬衫。','我想买一件衬衫。').parts);if(!redExample.includes('aria-label="Chữ sai hoặc thừa">下</span>')||redExample.includes('件')||redExample.includes('typed-missing'))throw Error('Replacement not marked privately');const missingExample=submittedHanziFeedback(compareHanzi('我想买衬衫','我想买一件衬衫').parts);if(!missingExample.includes('□□')||missingExample.includes('件'))throw Error('Missing character feedback');const extraExample=submittedHanziFeedback(compareHanzi('我想买一件件衬衫','我想买一件衬衫').parts);if(!extraExample.includes('aria-label="Chữ sai hoặc thừa">件</span>'))throw Error('Extra character feedback');if(submittedHanziFeedback(compareHanzi('<我','我').parts).includes('> <'))throw Error('Feedback escaping');`);
 console.log('PASS: red feedback identifies substitutions, insertions and missing characters without exposing hidden answers.');
+
+// New course integration: the existing HSK2 suite above remains unchanged.
+vm.runInContext(fs.readFileSync('dist/q3b1-data.js','utf8'),sandbox);
+vm.runInContext(fs.readFileSync('dist/q3b1.js','utf8'),sandbox);
+run('switchCourseLevel(2); switchTextbookLesson("4"); state.known=[2,4]; state.q3b1Notes=""; switchCourseLevel(3)');
+if(run('words.length')!==22||run('words[0][0]')!=='北方'||run('state.lesson')!=='1')throw Error('Q3 data/lesson isolation');
+for(const route of ['home','words','grammar','dialogue','practice','listening','writing']){sandbox.location.hash='#'+route;run('render()');if(!el('#app').innerHTML.length)throw Error('Q3 empty route '+route);if(route==='grammar'&&!el('#app').innerHTML.includes('休息休息'))throw Error('Q3 grammar');if(route==='dialogue'&&!el('#app').innerHTML.includes('我家在农村'))throw Error('Q3 dialogues');if(route==='listening'&&(!el('#app').innerHTML.includes('Q3B1.NC.MP3')||!el('#app').innerHTML.includes('未')&&!el('#app').innerHTML.includes(' chưa')))throw Error('Q3 audio source');}
+for(const mode of ['vocab','reading','choose','positions','pictures','notes']){run('q3PracticeMode="'+mode+'";q3Practice()');if(!el('#q3Area').innerHTML.length)throw Error('Q3 empty practice '+mode);}
+run('q3PracticeMode="vocab";q3Practice()');['站','新鲜','热闹','离'].forEach((a,i)=>el('#q3Answer'+i).value=a);el('#q3ExerciseForm').onsubmit({preventDefault(){}});if(!el('#q3Score').textContent.includes('4 / 4'))throw Error('Q3 vocabulary grading');
+if(!run('q3Grade("choose",1,"有，在").correct')||!run('q3Grade("positions",0,"前面").correct')||run('q3Grade("positions",0,"后边").correct'))throw Error('Q3 answer variants');
+run('state.known=[7];state.q3b1Notes="我的家";switchCourseLevel(2)');if(run('state.lesson')!=='4'||run('state.known.join()')!=='2,4')throw Error('HSK2 progress lost');run('switchCourseLevel(3)');if(run('state.known.join()')!=='7'||run('state.q3b1Notes')!=='我的家')throw Error('Q3 progress lost');
+for(let i=1;i<=13;i++)if(fs.statSync('dist/images/q3b1/page-'+i+'.png').size<1000)throw Error('Q3 page missing');for(const file of ['Q3B1.mp3','Q3B1.NC.MP3'])if(fs.statSync('dist/audio/'+file).size<1000)throw Error('Q3 audio missing');
+console.log('PASS: Quyển 3 Lesson 1 seven views, 22 words, two dialogues, six practice modes, grading variants, 13 source pages, two audio files and isolated HSK2/HSK3 progress.');

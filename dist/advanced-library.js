@@ -10,7 +10,7 @@ function activateAdvancedLevel(level){
 }
 const originalAdvancedTabsBinding=bindAdvancedVocabularyTabs;
 bindAdvancedVocabularyTabs=function(){
- if(state.level===2){originalAdvancedTabsBinding();return;}
+ if(state.level===2||(state.level===3&&courses[3].length)){originalAdvancedTabsBinding();return;}
  document.querySelector('#practiceTab').onclick=()=>showAdvancedLessonUnavailable('practice');
  document.querySelector('#transcriptTab').onclick=()=>showAdvancedLessonUnavailable('transcript');
  document.querySelector('#advancedTab').onclick=()=>{if(storyIsActive()&&storySession?.position<hsk2Story.lines.length)storyCapture();pages.stories();};

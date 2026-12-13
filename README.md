@@ -73,3 +73,9 @@ Lesson 9 — 你见过熊猫吗？ adds nineteen vocabulary groups (动物 and �
 HSK2 Lesson 10
 
 Lesson 10 — 给您添麻烦了！ adds nineteen vocabulary groups, two transcribed host/guest dialogues, courtesy expressions and clearly labelled pattern review (the textbook has no separate new grammar section), six picture-review tasks, cloze/reading/rearrangement activities, a food introduction and three-person visit simulation. Twelve source pages 117–128 and four Q2B10 MP3 files are preserved. NC1–NC3 transcripts and original letter keys were visually checked against answer PDF page 21; fifteen independently authored listening questions are labelled separately. Textbook 10-3 remains ungraded until its corresponding recording/transcript is verified. Textbook questions not directly settled by the dialogue are explicitly identified. Progress is isolated across Lessons 1–10; advanced vocabulary is unchanged.
+
+### Quyển 3 · Bài 1 (HSK3)
+
+Added the user's textbook pages 1–13 and original Q3B1.mp3 / Q3B1.NC.MP3. Includes 22 vocabulary entries with authored sentence contexts, two transcribed textbook dialogues, existence sentences with 有 / 是, verb reduplication, vocabulary/reading/location/有是 在 exercises, picture prompts, saved open writing and handwriting practice. The four grammar display modes and shared Mandarin AI playback remain available. Course snapshots preserve active HSK2 and HSK3 lesson progress independently. Audio files are not assigned to textbook listening codes or automatically graded without a verified transcript.
+
+Validation: node verify.cjs covers all previous lessons plus new course routing, exercise grading, source assets and round-trip HSK2/HSK3 progress.
