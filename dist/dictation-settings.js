@@ -43,7 +43,7 @@ function bindDictationSettings(){
   const dialog=document.querySelector('#dictationSettingsDialog');
   document.querySelector('#openDictationSettings').onclick=()=>{stopWordAudio();soloDictationKey=null;dialog.showModal();};
   document.querySelector('#closeDictationSettings').onclick=()=>dialog.close();
-  dialog.onclose=()=>{soloDictationKey=null;document.querySelector('#openDictationSettings').focus();};
+  dialog.onclose=()=>{soloDictationKey=null;(document.querySelector('#hanziAnswer')||document.querySelector('#openDictationSettings')).focus();};
   dialog.onclick=e=>{if(e.target===dialog){const rect=dialog.getBoundingClientRect();if(e.clientX<rect.left||e.clientX>rect.right||e.clientY<rect.top||e.clientY>rect.bottom)dialog.close();}};
   for(const [id,key,type] of [['settingReplayKey','replayKey','string'],['settingPlayKey','playKey','string'],['settingAutoReplay','autoReplay','number'],['settingReplayDelay','replayDelay','number'],['settingSuggestions','suggestions','bool'],['settingShortcutTips','shortcutTips','bool']]){
     const control=document.querySelector('#'+id);control.onchange=e=>{const previous=dictationPrefs()[key],value=type==='bool'?e.target.value==='true':type==='number'?Number(e.target.value):e.target.value;
@@ -52,7 +52,7 @@ function bindDictationSettings(){
   applyDictationInputPrefs();
 }
 function dictationShortcutsActive(e){
-  if(!dictationSession||dictationSession.tab==='transcript'||state.level!==2||!document.querySelector('#dictationForm'))return false;
+  if(!dictationSession||dictationSession.tab==='transcript'||!document.querySelector('#dictationForm'))return false;
   if(document.querySelector('#dictationSettingsDialog')?.open||e.isComposing||dictationSession.composing)return false;
   const target=e.target;if(target&&['SELECT','BUTTON','INPUT'].includes(target.tagName))return false;
   return true;
