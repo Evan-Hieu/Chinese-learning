@@ -1,11 +1,12 @@
 // Vocabulary listening practice. Browser speech is separate from the textbook recordings.
-let dictationSession=null,wordReplayTimer=null,wordSpeechEpoch=0,wordUtterance=null;
+let dictationSession=null,wordReplayTimer=null,wordSpeechEpoch=0,wordUtterance=null,wordFixedAudio=null;
 function vocabularyTabsMarkup(active){return '<div class="dictation-tabs" role="tablist" aria-label="Chế độ học từ">'+[['practice','practiceTab','Nghe & gõ'],['transcript','transcriptTab','Toàn bộ từ vựng'],['advanced','advancedTab','Từ vựng nâng cao']].map(([key,id,label])=>'<button role="tab" id="'+id+'" aria-controls="practicePanel" aria-selected="'+(active===key)+'">'+label+'</button>').join('')+'</div>';}
 function stopWordAudio(preservePlaylist=false){
   if(!preservePlaylist)cancelContextPlayback();
   wordSpeechEpoch++;
   if(wordReplayTimer!==null){clearTimeout(wordReplayTimer);wordReplayTimer=null;}
   wordUtterance=null;
+  if(wordFixedAudio){wordFixedAudio.onended=wordFixedAudio.onerror=wordFixedAudio.onplaying=null;wordFixedAudio.pause();wordFixedAudio=null;}
   if(window.speechSynthesis)window.speechSynthesis.cancel();
   const button=document.querySelector('#listenWord');if(button)button.textContent='▶';
 }
@@ -104,6 +105,7 @@ function showDictation(){
 }
 function toggleWordPlayback(){
   const synth=window.speechSynthesis,status=document.querySelector('#speechStatus');
+  if(wordFixedAudio){if(wordFixedAudio.paused){wordFixedAudio.play().catch(()=>{status.textContent='Không phát được bản đọc. Bấm nghe để thử lại.';});}else{wordFixedAudio.pause();document.querySelector('#listenWord').textContent='▶';status.textContent='Đã tạm dừng. Bấm ▶ để tiếp tục.';}return;}
   if(synth?.paused&&wordUtterance){synth.resume();document.querySelector('#listenWord').textContent='❚❚';status.textContent='Đang đọc…';return;}
   if(synth?.speaking&&wordUtterance){synth.pause();document.querySelector('#listenWord').textContent='▶';status.textContent='Đã tạm dừng. Bấm ▶ để tiếp tục.';return;}
   if(wordReplayTimer!==null){stopWordAudio();status.textContent='Đã dừng tự nghe lại. Bấm ▶ để phát.';return;}
@@ -111,16 +113,17 @@ function toggleWordPlayback(){
 }
 function speakWord(text,options={}){
   const status=document.querySelector('#speechStatus');
-  if(!window.speechSynthesis||!window.SpeechSynthesisUtterance){status.textContent='Trình duyệt chưa hỗ trợ đọc từ. Bạn vẫn có thể xem đáp án để học từ.';return false;}
+  const fixedSource=normalizeHanzi(text)==='我想给手机充值'&&typeof window.Audio==='function'?'audio/pronunciation/q3b2-recharge.mp3':null;
+  if(!fixedSource&&(!window.speechSynthesis||!window.SpeechSynthesisUtterance)){status.textContent='Trình duyệt chưa hỗ trợ đọc từ. Bạn vẫn có thể xem đáp án để học từ.';return false;}
   stopWordAudio(!!options.playlist);const epoch=wordSpeechEpoch,session=dictationSession,position=activeSpeechPosition();
-  const voices=window.speechSynthesis.getVoices();
+  const voices=window.speechSynthesis?.getVoices()||[];
   const voice=preferredMandarinVoice(voices);
-  if(!voice){status.textContent='Chưa tìm thấy giọng tiếng Trung. Hãy bật hoặc cài giọng tiếng Trung trong thiết bị rồi thử lại. Bạn vẫn có thể dùng “Xem đáp án”.';return false;}
-  const utterance=new window.SpeechSynthesisUtterance(text.replace(/[…。，]/g,' ').trim());wordUtterance=utterance;
-  utterance.volume=Number(session.volume===undefined?1:session.volume);utterance.voice=voice;utterance.lang=voice.lang;utterance.rate=Number(document.querySelector('#wordRate')?.value)||Number(vocabularySpeechRate());
+  if(!voice&&!fixedSource){status.textContent='Chưa tìm thấy giọng tiếng Trung. Hãy bật hoặc cài giọng tiếng Trung trong thiết bị rồi thử lại. Bạn vẫn có thể dùng “Xem đáp án”.';return false;}
+  const utterance=fixedSource?{}:new window.SpeechSynthesisUtterance(text.replace(/[…。，]/g,' ').trim());wordUtterance=utterance;
+  utterance.volume=Number(session.volume===undefined?1:session.volume);utterance.voice=voice;utterance.lang=voice?.lang||'zh-CN';utterance.rate=Number(document.querySelector('#wordRate')?.value)||Number(vocabularySpeechRate());
   utterance.onstart=()=>{if(epoch!==wordSpeechEpoch)return;status.textContent=options.playlist?'Đang nghe toàn bộ bài · Câu '+(position+1)+' / '+session.queue.length:'Đang đọc…';document.querySelector('#listenWord').textContent='❚❚';};
   utterance.onend=()=>{
-    if(epoch!==wordSpeechEpoch)return;wordUtterance=null;document.querySelector('#listenWord').textContent='▶';
+    if(epoch!==wordSpeechEpoch)return;wordUtterance=null;wordFixedAudio=null;document.querySelector('#listenWord').textContent='▶';
     if(options.onComplete){options.onComplete();return;}
     const prefs=dictationPrefs();
     const remaining=Number.isInteger(options.repeatsRemaining)?options.repeatsRemaining:prefs.autoReplay;
@@ -131,6 +134,7 @@ function speakWord(text,options={}){
     }else status.textContent='Đã đọc xong. Bấm ▶ để nghe lại.';
   };
   utterance.onerror=event=>{if(epoch!==wordSpeechEpoch)return;wordUtterance=null;document.querySelector('#listenWord').textContent='▶';if(event.error!=='canceled'&&event.error!=='interrupted')status.textContent='Không phát được giọng đọc. Hãy thử lại hoặc xem đáp án.';if(options.onError)options.onError();};
+  if(fixedSource){const clip=new window.Audio(fixedSource);wordFixedAudio=clip;clip.volume=utterance.volume;clip.playbackRate=utterance.rate;clip.onplaying=utterance.onstart;clip.onended=utterance.onend;clip.onerror=()=>utterance.onerror({error:'audio-error'});clip.play().catch(()=>{if(epoch===wordSpeechEpoch)utterance.onerror({error:'audio-error'});});return true;}
   window.speechSynthesis.resume();window.speechSynthesis.speak(utterance);return true;
 }
 function markDictationWrong(){
